@@ -48,11 +48,9 @@ Priorizo o entendimento das regras de negócio, documentação, arquitetura sust
 
 A maior parte do meu trabalho envolve repositórios privados. As contribuições públicas, quando disponíveis, podem ser acompanhadas no [perfil GitHub](https://github.com/owellv).
 
-## GLITCH — Identidade digital
-
 <p align="center"><img src="assets/glitch.jpg" alt="GLITCH, mascote digital com óculos e fragmentos de pixels" width="128"></p>
 
-<p align="center"><strong>Not a bug. An unexpected evolution.</strong><br><em>Não é um erro. É uma evolução inesperada.</em></p>
+<p align="center"><strong>Not a bug. An unexpected evolution.</strong></p>
 
 ## Contato
 
