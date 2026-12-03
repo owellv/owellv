@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Wellington Vieira — Dados, Desenvolvimento e Automação">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#172440"/></linearGradient><linearGradient id="accent"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#818CF8"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#818CF8" stroke-opacity=".12"/></pattern></defs>
+<rect width="1200" height="360" rx="18" fill="url(#bg)"/><rect x="740" width="460" height="360" fill="url(#grid)"/>
+<rect x="52" y="54" width="84" height="5" rx="2" fill="url(#accent)"/><text x="52" y="101" fill="#A5B4FC" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">PORTFÓLIO PROFISSIONAL</text>
+<text x="48" y="173" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="64" font-weight="700">Wellington Vieira</text>
+<text x="52" y="218" fill="#A5B4FC" font-family="Arial,sans-serif" font-size="22" font-weight="600">DADOS  /  DESENVOLVIMENTO  /  AUTOMAÇÃO</text>
+<text x="52" y="269" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="22">Transformando desafios operacionais em soluções tecnológicas.</text>
+<g fill="none" stroke="#818CF8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M929 116l-48 48 48 48m111-96l48 48-48 48m-35-110l-40 124"/><path d="M860 270h248" opacity=".4"/><circle cx="887" cy="270" r="5" fill="#818CF8"/><circle cx="1081" cy="270" r="5" fill="#818CF8"/></g>
+<rect x="0" y="345" width="1200" height="5" fill="url(#accent)"/></svg>
